@@ -1,0 +1,86 @@
+[
+  {
+    "title": "泊松均值的唯一最优值",
+    "domain": "mathematics",
+    "question": "峰值 M(λ) 在 λ > 0 上是否取得唯一最大值？",
+    "sources": [
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/pdf/2508.07099v1#page=10",
+        "claim": "§3.1，第 10 页，图 6 后给出存在性猜想并提出唯一性问题。",
+        "checkedAt": "2026-12-14",
+        "license": "arXiv non-exclusive distribution"
+      }
+    ],
+    "knownBoundary": "隐式方程和约 1.67 的数值观察。",
+    "proposedContribution": "证明严格单峰性，给出唯一根的有理数区间和大均值渐近式。",
+    "result": "最优均值 1.66915251934，极限峰值约 9.5156993%。",
+    "location": "第 3–5、9 节",
+    "scores": {
+      "significance": 4,
+      "tractability": 4,
+      "formalizability": 3,
+      "noveltyEvidence": 4
+    },
+    "confidence": "高，数值界有精确证书。",
+    "blocker": "核对终稿与其他引用，并独立检查第 4 节的全域判号。",
+    "status": "delivered",
+    "scope": "本地证明稿，未同行评审"
+  },
+  {
+    "title": "均匀阈值的峰值衰减",
+    "domain": "mathematics",
+    "question": "阈值在 0 至 k 上均匀时，峰值是否趋于零？",
+    "sources": [
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/pdf/2508.07099v1#page=15",
+        "claim": "§3.3，第 15 页，图 12 后提出猜想并报告未听过者比例的数值。",
+        "checkedAt": "2026-12-14",
+        "license": "arXiv non-exclusive distribution"
+      }
+    ],
+    "knownBoundary": "峰值趋零的猜想，最终未听过者比例约 0.3085 的估计。",
+    "proposedContribution": "给出主项、误差和终止比例，补充人数及阈值上限同时增长的三种情形。",
+    "result": "(k+1) Mₖ → 0.27203095366，最终未听过者比例 → 0.30850971585。",
+    "location": "第 6–8 节",
+    "scores": {
+      "significance": 4,
+      "tractability": 5,
+      "formalizability": 3,
+      "noveltyEvidence": 4
+    },
+    "confidence": "高，联合极限仍待同行核查。",
+    "blocker": "两种极限次序需明确区分，临界情形的停止时间收敛待独立复核。",
+    "status": "delivered",
+    "scope": "本地证明稿，未同行评审"
+  },
+  {
+    "title": "Zeta 指数与峰值",
+    "domain": "mathematics",
+    "question": "指数 a > 1 增大时，峰值是否严格增加？",
+    "sources": [
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/pdf/2508.07099v1#page=12",
+        "claim": "§3.2，第 12–13 页给出大指数极限的数值解释。",
+        "checkedAt": "2026-12-14",
+        "license": "arXiv non-exclusive distribution"
+      }
+    ],
+    "knownBoundary": "原文观察到经典模型的极限，未把严格单调性列为正式猜想。",
+    "proposedContribution": "比较峰值所在区间内的阈值贡献，证明严格单调和极限。",
+    "result": "峰值随指数严格增加，趋于 1 − log 2。",
+    "location": "第 6 节，命题 6",
+    "scores": {
+      "significance": 2,
+      "tractability": 5,
+      "formalizability": 3,
+      "noveltyEvidence": 2
+    },
+    "confidence": "高，原创性证据较弱。",
+    "blocker": "作为补充命题，不单独主张解决了原作者提出的猜想。",
+    "status": "delivered",
+    "scope": "本地证明稿，未同行评审"
+  }
+]

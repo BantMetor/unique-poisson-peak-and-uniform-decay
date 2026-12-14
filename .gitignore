@@ -1,0 +1,6 @@
+.tools/
+tmp/
+.lake/
+__pycache__/
+*.pyc
+.env

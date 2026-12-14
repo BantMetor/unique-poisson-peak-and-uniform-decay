@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>随机认知模型 · 研究记录</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:32px 5% 64px;max-width:1060px;color:#172735;background:#fafbf9;font:16px/1.8 "Microsoft YaHei",sans-serif}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;color:#006562;border-bottom:2px solid #006562;font-weight:bold;padding:6px 0;letter-spacing:.08em}
+h1{font-size:clamp(27px,4vw,40px);line-height:1.35;margin:28px 0 10px} h2{font-size:23px;margin:12px 0 2px}h3{font-size:17px;margin:24px 0 4px}
+p{margin:6px 0} a{color:#006562;text-underline-offset:4px}nav{display:flex;flex-wrap:wrap;gap:8px 22px;margin:16px 0}
+article{border-top:1px solid #adbfbd;padding:16px 0}figure{margin:24px 0;background:white;padding:18px}img{width:100%}
+figcaption,small{color:#495960;font-size:14px}b{color:#006562}summary{cursor:pointer;color:#006562;font-weight:600;padding:7px 0}
+aside{border-left:4px solid #a75925;background:#fcf3e7;padding:12px 16px;margin:12px 0}footer{border-top:2px solid #006562;margin-top:20px}
+</style><body><header><span>概率论 · 统计物理</span><span>2026 / 12 / 14</span></header>
+<main><h1>传播峰值与随机认知阈值</h1>
+<p>研究对象是最初只有一名传播者、人与人均匀接触的 Maki–Thompson 模型。阈值为零的人第一次听到就拒绝传播。</p>
+<nav><a href="../output/pdf/peaks.pdf">阅读英文证明稿 ↗</a><a href="../README.md">中文导读</a><a href="log.md">查新与复核记录</a><a href="../peaks.typ">可编辑稿</a><a href="candidates.json">候选数据</a></nav>
+<aside>两项原文问题均有解析证明稿。期刊终稿与全部引用尚未核全，尚无独立同行评审。下方分数只用于本项目选题。</aside>
+<figure><img src="peaks.svg" alt="左图为泊松均值与峰值关系，右图为均匀阈值下的缩放峰值"><figcaption>图 1　泊松峰值在均值约 1.67 处达到最大，均匀阈值下的峰值乘以 k+1 后趋近 0.27203。图中曲线和点由原始漂移系数独立计算。</figcaption></figure>
+<article><small>01　第 3–5、9 节　·　本地证明稿，未同行评审</small>
+    <h2>泊松均值的唯一最优值</h2><p>峰值 M(λ) 在 λ &gt; 0 上是否取得唯一最大值？</p><p><b>最优均值 1.66915251934，极限峰值约 9.5156993%。</b></p>
+    <details><summary>原文依据与待核项</summary>
+    <p><a href="https://arxiv.org/pdf/2508.07099v1#page=10">原文 §3.1，第 10 页，图 6 后给出存在性猜想并提出唯一性问题。</a></p>
+    <p>文献已知范围为隐式方程和约 1.67 的数值观察。</p><p>证明严格单峰性，给出唯一根的有理数区间和大均值渐近式。</p>
+    <p>推导信心较高，数值界有精确证书。核对终稿与其他引用，并独立检查第 4 节的全域判号。</p>
+    <small>意义 / 可行性 / 形式化可行性 / 查新证据　4 / 4 / 3 / 4　（各项满分 5）</small></details></article>
+<article><small>02　第 6–8 节　·　本地证明稿，未同行评审</small>
+    <h2>均匀阈值的峰值衰减</h2><p>阈值在 0 至 k 上均匀时，峰值是否趋于零？</p><p><b>(k+1) Mₖ → 0.27203095366，最终未听过者比例 → 0.30850971585。</b></p>
+    <details><summary>原文依据与待核项</summary>
+    <p><a href="https://arxiv.org/pdf/2508.07099v1#page=15">原文 §3.3，第 15 页，图 12 后提出猜想并报告未听过者比例的数值。</a></p>
+    <p>文献已知范围为峰值趋零的猜想，最终未听过者比例约 0.3085 的估计。</p><p>给出主项、误差和终止比例，补充人数及阈值上限同时增长的三种情形。</p>
+    <p>推导信心较高，联合极限仍待同行核查。两种极限次序需明确区分，临界情形的停止时间收敛待独立复核。</p>
+    <small>意义 / 可行性 / 形式化可行性 / 查新证据　4 / 5 / 3 / 4　（各项满分 5）</small></details></article>
+<article><small>03　第 6 节，命题 6　·　本地证明稿，未同行评审</small>
+    <h2>Zeta 指数与峰值</h2><p>指数 a &gt; 1 增大时，峰值是否严格增加？</p><p><b>峰值随指数严格增加，趋于 1 − log 2。</b></p>
+    <details><summary>原文依据与待核项</summary>
+    <p><a href="https://arxiv.org/pdf/2508.07099v1#page=12">原文 §3.2，第 12–13 页给出大指数极限的数值解释。</a></p>
+    <p>文献已知范围为原文观察到经典模型的极限，未把严格单调性列为正式猜想。</p><p>比较峰值所在区间内的阈值贡献，证明严格单调和极限。</p>
+    <p>推导信心较高，原创性证据较弱。作为补充命题，不单独主张解决了原作者提出的猜想。</p>
+    <small>意义 / 可行性 / 形式化可行性 / 查新证据　2 / 5 / 3 / 2　（各项满分 5）</small></details></article>
+</main><footer><h3>核验记录 · Lean 4.19.0</h3><p>8 条引理编译通过，覆盖离散恒等式与不等式。全文解析证明与概率极限仍需人工复核。</p>
+<nav><a href="../lean/Peak.lean">Lean 源码</a><a href="../verification/lean-check.json">编译记录</a>
+<a href="../verification/certificate.txt">有理数证书</a><a href="../verification/certify.py">证书算法</a>
+<a href="../verification/diagnostics.txt">独立复算</a><a href="../verification/diagnostics.py">复算代码</a>
+<a href="../verification/figure.py">绘图脚本</a></nav></footer></body></html>

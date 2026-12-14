@@ -1,0 +1,13 @@
+{
+  "checkedAt": "2026-12-14T21:27:41.065673+08:00",
+  "command": "lake env lean Peak.lean",
+  "project": "lean",
+  "source": "lean/Peak.lean",
+  "exitCode": 0,
+  "passed": true,
+  "stdout": "'Peak.clock_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Peak.time_increment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Peak.parameter_increment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Peak.uniform_coefficient' depends on axioms: [propext, Quot.sound]\n'Peak.weight_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Peak.weight_decreases' depends on axioms: [propext, Quot.sound]\n'Peak.small_region' depends on axioms: [propext, Quot.sound]\n'Peak.middle_region' depends on axioms: [propext, Quot.sound]\n",
+  "stderr": "",
+  "hasSorry": false,
+  "hasAdmit": false,
+  "timedOut": false
+}
